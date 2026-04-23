@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mr. Tony Bistro – Las hamburguesas más sabrosas de Aguascalientes. Pedidos por WhatsApp." />
+  <meta name="theme-color" content="#1a1008" />
+  <title>Mr. Tony Bistro 👑 – Hamburguesas & Más | Aguascalientes</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;800;900&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-crown">👑</div>
+      <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+      <p class="loader-text">MR. TONY BISTRO</p>
+    </div>
+  </div>
+
+  <!-- ========== CURSOR PERSONALIZADO ========== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-crown">👑</span>
+        <span class="logo-mr">MR. <span class="logo-tony">TONY</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#menu" class="nav-link" data-text="Menú">Menú</a></li>
+        <li><a href="#especialidades" class="nav-link" data-text="Especialidades">Especialidades</a></li>
+        <li><a href="#nosotros" class="nav-link" data-text="Nosotros">Nosotros</a></li>
+        <li><a href="#salsas" class="nav-link" data-text="Salsas">Salsas</a></li>
+        <li><a href="#galeria" class="nav-link" data-text="Galería">Galería</a></li>
+        <li><a href="#ubicacion" class="nav-link" data-text="Ubicación">Ubicación</a></li>
+      </ul>
+
+      <a href="https://wa.me/524492908767?text=¡Hola!%20Quiero%20hacer%20un%20pedido%20🍔" target="_blank" class="nav-cta">
+        <span>📲</span> Ordenar
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Overlay -->
+    <div class="mobile-overlay" id="mobileOverlay">
+      <button class="mobile-close" id="mobileClose">✕</button>
+      <ul class="mobile-nav-links">
+        <li><a href="#menu" class="mobile-link">🍔 Menú</a></li>
+        <li><a href="#especialidades" class="mobile-link">⭐ Especialidades</a></li>
+        <li><a href="#nosotros" class="mobile-link">🏠 Nosotros</a></li>
+        <li><a href="#salsas" class="mobile-link">🔥 Salsas</a></li>
+        <li><a href="#galeria" class="mobile-link">📸 Galería</a></li>
+        <li><a href="#ubicacion" class="mobile-link">📍 Ubicación</a></li>
+      </ul>
+      <a href="https://wa.me/524492908767" target="_blank" class="mobile-wa-btn">
+        📲 Pedir por WhatsApp
+      </a>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-mesh"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-pill" data-aos="fade-down">
+        <span class="pill-dot"></span> Ahora abierto · Aguascalientes
+      </div>
+
+      <div class="hero-crown-wrap" data-aos="zoom-in" data-aos-delay="100">
+        <span class="hero-crown-emoji">👑</span>
+      </div>
+
+      <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+        <span class="ht-mr">MR.</span>
+        <span class="ht-tony">TONY</span>
+        <span class="ht-bistro">BISTRO</span>
+      </h1>
+
+      <p class="hero-tagline" data-aos="fade-up" data-aos-delay="350">
+        <span class="dancing">El sabor que te enamora</span>
+      </p>
+
+      <p class="hero-desc" data-aos="fade-up" data-aos-delay="450">
+        Hamburguesas artesanales, wings explosivos y salsas únicas hechas con pasión.<br>
+        <strong>El mejor sabor en Aguascalientes.</strong>
+      </p>
+
+      <div class="hero-actions" data-aos="fade-up" data-aos-delay="550">
+        <a href="#menu" class="btn-gold">
+          <span>🍔</span> Ver Menú Completo
+        </a>
+        <a href="https://wa.me/524492908767?text=¡Hola!%20Quiero%20hacer%20un%20pedido%20🍔" target="_blank" class="btn-outline">
+          <span>📲</span> Pedir Ahora
+        </a>
+      </div>
+
+      <div class="hero-stats" data-aos="fade-up" data-aos-delay="650">
+        <div class="stat">
+          <span class="stat-num" data-count="10">0</span><span class="stat-num">+</span>
+          <span class="stat-label">Hamburguesas</span>
+        </div>
+        <div class="stat-div"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="9">0</span>
+          <span class="stat-label">Salsas únicas</span>
+        </div>
+        <div class="stat-div"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="5">0</span><span class="stat-num">★</span>
+          <span class="stat-label">Calidad</span>
+        </div>
+        <div class="stat-div"></div>
+        <div class="stat">
+          <span class="stat-num">📍</span>
+          <span class="stat-label">Aguascalientes</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint" data-aos="fade-up" data-aos-delay="800">
+      <span>Desliza para explorar</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ========== BANNER PROMO ========== -->
+  <div class="promo-banner">
+    <div class="promo-track">
+      <span>👑 MR. TONY BISTRO</span>
+      <span>🍔 HAMBURGUESAS ARTESANALES</span>
+      <span>🔥 SALSAS ÚNICAS</span>
+      <span>🍗 WINGS & SNACKS</span>
+      <span>📲 PIDE POR WHATSAPP</span>
+      <span>📍 AGUASCALIENTES</span>
+      <span>👑 MR. TONY BISTRO</span>
+      <span>🍔 HAMBURGUESAS ARTESANALES</span>
+      <span>🔥 SALSAS ÚNICAS</span>
+      <span>🍗 WINGS & SNACKS</span>
+      <span>📲 PIDE POR WHATSAPP</span>
+      <span>📍 AGUASCALIENTES</span>
+    </div>
+  </div>
+
+  <!-- ========== ESPECIALIDADES ========== -->
+  <section id="especialidades">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-tag">Lo más pedido</div>
+      <h2 class="section-title">NUESTRAS<br>ESPECIALIDADES ⭐</h2>
+      <p class="section-sub">Las favoritas que no te puedes perder</p>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="especial-grid">
+      <div class="especial-card featured" data-aos="fade-up" data-aos-delay="100">
+        <div class="ec-badge">👑 REINA</div>
+        <div class="ec-emoji">🏆</div>
+        <h3 class="ec-name">BIG BOSS</h3>
+        <p class="ec-desc">La más épica del menú. Carne de res + chorizo argentino + pollo + quesos + tocino. Una bestia de sabor.</p>
+        <div class="ec-ingredients">
+          <span>🥩 Res</span><span>🌭 Chorizo</span><span>🍗 Pollo</span><span>🧀 Quesos</span><span>🥓 Tocino</span>
+        </div>
+        <div class="ec-price">$150</div>
+        <a href="https://wa.me/524492908767?text=Quiero%20una%20Big%20Boss%20🏆" target="_blank" class="ec-btn">Pedir ésta</a>
+      </div>
+
+      <div class="especial-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="ec-badge">🔥 TOP</div>
+        <div class="ec-emoji">👑</div>
+        <h3 class="ec-name">BIG MAMA</h3>
+        <p class="ec-desc">Doble carne, jamón, doble queso y aros de cebolla. El clásico que nunca falla.</p>
+        <div class="ec-ingredients">
+          <span>🥩 Doble carne</span><span>🥓 Jamón</span><span>🧅 Aros</span>
+        </div>
+        <div class="ec-price">$120</div>
+        <a href="https://wa.me/524492908767?text=Quiero%20una%20Big%20Mama%20👑" target="_blank" class="ec-btn">Pedir ésta</a>
+      </div>
+
+      <div class="especial-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="ec-badge">🌶️ Picosa</div>
+        <div class="ec-emoji">🍗</div>
+        <h3 class="ec-name">NASHVILLE</h3>
+        <p class="ec-desc">Pollo empanizado estilo picante, queso derretido, tocino crocante y coleslaw cremoso.</p>
+        <div class="ec-ingredients">
+          <span>🍗 Pollo</span><span>🧀 Queso</span><span>🥓 Tocino</span><span>🥗 Coleslaw</span>
+        </div>
+        <div class="ec-price">$100</div>
+        <a href="https://wa.me/524492908767?text=Quiero%20una%20Nashville%20🍗" target="_blank" class="ec-btn">Pedir ésta</a>
+      </div>
+
+      <div class="especial-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="ec-badge">🍍 Especial</div>
+        <div class="ec-emoji">🌺</div>
+        <h3 class="ec-name">OHANA</h3>
+        <p class="ec-desc">El sabor tropical que te sorprende. Carne, jamón, tocino, piña caramelizada y doble queso.</p>
+        <div class="ec-ingredients">
+          <span>🥩 Carne</span><span>🍍 Piña</span><span>🥓 Tocino</span><span>🧀 Doble queso</span>
+        </div>
+        <div class="ec-price">$95</div>
+        <a href="https://wa.me/524492908767?text=Quiero%20una%20Ohana%20🍍" target="_blank" class="ec-btn">Pedir ésta</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENÚ COMPLETO ========== -->
+  <section id="menu">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-tag">Carta Completa</div>
+      <h2 class="section-title" style="color:white">TODO EL<br>MENÚ 📋</h2>
+      <p class="section-sub" style="color:rgba(255,255,255,0.5)">Toca cada categoría para explorar</p>
+      <div class="section-line"></div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="menu-tabs" data-aos="fade-up">
+      <button class="tab-btn active" data-tab="hamburguesas">🍔 Hamburguesas</button>
+      <button class="tab-btn" data-tab="wings">🍗 Wings & Snacks</button>
+      <button class="tab-btn" data-tab="hotdogs">🌭 Hot Dogs</button>
+      <button class="tab-btn" data-tab="quesadillas">🫓 Quesadillas</button>
+      <button class="tab-btn" data-tab="ensaladas">🥗 Ensaladas</button>
+      <button class="tab-btn" data-tab="sandwiches">🥪 Sandwiches</button>
+      <button class="tab-btn" data-tab="bebidas">🥤 Bebidas</button>
+    </div>
+
+    <!-- Panel: HAMBURGUESAS -->
+    <div class="menu-panel active" id="tab-hamburguesas">
+      <div class="menu-note">✅ Todas incluyen: lechuga, jitomate, cebolla, aguacate y aderezos</div>
+      <div class="menu-grid">
+
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top">
+            <div class="mc-emoji">🍔</div>
+            <div class="mc-info">
+              <h4 class="mc-name">CACHY</h4>
+              <p class="mc-desc">Carne y jamón</p>
+            </div>
+          </div>
+          <div class="mc-bottom">
+            <span class="mc-price">$75</span>
+            <a href="https://wa.me/524492908767?text=Quiero%20una%20Cachy" target="_blank" class="mc-order">Pedir 🛒</a>
+          </div>
+        </div>
+
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top">
+            <div class="mc-emoji">🧀</div>
+            <div class="mc-info">
+              <h4 class="mc-name">DELICIOSA</h4>
+              <p class="mc-desc">Carne, jamón y queso (blanco o amarillo)</p>
+            </div>
+          </div>
+          <div class="mc-bottom">
+            <span class="mc-price">$80</span>
+            <a href="https://wa.me/524492908767?text=Quiero%20una%20Deliciosa" target="_blank" class="mc-order">Pedir 🛒</a>
+          </div>
+        </div>
+
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top">
+            <div class="mc-emoji">⭐</div>
+            <div class="mc-info">
+              <h4 class="mc-name">SUPREME</h4>
+              <p class="mc-desc">Carne, jamón y doble queso</p>
+            </div>
+          </div>
+          <div class="mc-bottom">
+            <span class="mc-price">$85</span>
+            <a href="https://wa.me/524492908767?text=Quiero%20una%20Supreme" target="_blank" class="mc-order">Pedir 🛒</a>
+          </div>
+        </div>
+
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top">
+            <div class="mc-emoji">🥓</div>
+            <div class="mc-info">
+              <h4 class="mc-name">BACON CHEESE</h4>
+              <p class="mc-desc">Carne, jamón, tocino y doble queso</p>
+            </div>
+          </div>
+          <div class="mc-bottom">
+            <span class="mc-price">$90</span>
+            <a href="https://wa.me/524492908767?text=Quiero%20una%20Bacon%20Cheese" target="_blank" class="mc-order">Pedir 🛒</a>
+          </div>
+        </div>
+
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top">
+            <div class="mc-emoji">🍍</div>
+            <div class="mc-info">
+              <h4 class="mc-name">OHANA</h4>
+              <p class="mc-desc">Carne, jamón, tocino, piña y doble queso</p>
+            </div>
+          </div>
+          <div class="mc-bottom">
+            <span class="mc-price">$95</span>
+            <a href="https://wa.me/524492908767?text=Quiero%20una%20Ohana" target="_blank" class="mc-order">Pedir 🛒</a>
+          </div>
+        </div>
+
+        <div class="menu-card hot" data-aos="fade-up">
+          <div class="mc-badge">🔥 MÁS PEDIDA</div>
+          <div class="mc-top">
+            <div class="mc-emoji">👑</div>
+            <div class="mc-info">
+              <h4 class="mc-name">BIG MAMA</h4>
+              <p class="mc-desc">Doble carne, jamón, doble queso, aros de cebolla</p>
+            </div>
+          </div>
+          <div class="mc-bottom">
+            <span class="mc-price">$120</span>
+            <a href="https://wa.me/524492908767?text=Quiero%20una%20Big%20Mama" target="_blank" class="mc-order">Pedir 🛒</a>
+          </div>
+        </div>
+
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top">
+            <div class="mc-emoji">🌶️</div>
+            <div class="mc-info">
+              <h4 class="mc-name">NASHVILLE</h4>
+              <p class="mc-desc">Pollo empanizado picosita, queso, tocino y coleslaw</p>
+            </div>
+          </div>
+          <div class="mc-bottom">
+            <span class="mc-price">$100</span>
+            <a href="https://wa.me/524492908767?text=Quiero%20una%20Nashville" target="_blank" class="mc-order">Pedir 🛒</a>
+          </div>
+        </div>
+
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top">
+            <div class="mc-emoji">🫧</div>
+            <div class="mc-info">
+              <h4 class="mc-name">BABY</h4>
+              <p class="mc-desc">Tradicional, bañada en queso cheddar con toque de tocino</p>
+            </div>
+          </div>
+          <div class="mc-bottom">
+            <span class="mc-price">$95</span>
+            <a href="https://wa.me/524492908767?text=Quiero%20una%20Baby" target="_blank" class="mc-order">Pedir 🛒</a>
+          </div>
+        </div>
+
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top">
+            <div class="mc-emoji">🍕</div>
+            <div class="mc-info">
+              <h4 class="mc-name">BABY PEPE</h4>
+              <p class="mc-desc">Bañada en queso asadero con pepperoni encima</p>
+            </div>
+          </div>
+          <div class="mc-bottom">
+            <span class="mc-price">$100</span>
+            <a href="https://wa.me/524492908767?text=Quiero%20una%20Baby%20Pepe" target="_blank" class="mc-order">Pedir 🛒</a>
+          </div>
+        </div>
+
+        <div class="menu-card boss" data-aos="fade-up">
+          <div class="mc-badge">💪 LA MÁXIMA</div>
+          <div class="mc-top">
+            <div class="mc-emoji">🏆</div>
+            <div class="mc-info">
+              <h4 class="mc-name">BIG BOSS</h4>
+              <p class="mc-desc">Res, chorizo argentino, pollo, quesos y tocino</p>
+            </div>
+          </div>
+          <div class="mc-bottom">
+            <span class="mc-price">$150</span>
+            <a href="https://wa.me/524492908767?text=Quiero%20una%20Big%20Boss%20🏆" target="_blank" class="mc-order">Pedir 🛒</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Panel: WINGS & SNACKS -->
+    <div class="menu-panel" id="tab-wings">
+      <div class="menu-grid">
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🍗</div>
+            <div class="mc-info"><h4 class="mc-name">ALITAS 12 PZAS</h4><p class="mc-desc">12 piezas de alitas crujientes</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$150</span><a href="https://wa.me/524492908767?text=Quiero%20Alitas%2012pzas" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card hot" data-aos="fade-up">
+          <div class="mc-badge">🍟 Con papas</div>
+          <div class="mc-top"><div class="mc-emoji">🍗</div>
+            <div class="mc-info"><h4 class="mc-name">ALITAS + PAPAS</h4><p class="mc-desc">12 alitas + papas gajo incluidas</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$190</span><a href="https://wa.me/524492908767?text=Quiero%20Alitas%20con%20papas" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🔵</div>
+            <div class="mc-info"><h4 class="mc-name">DORIBONELES</h4><p class="mc-desc">Snack especial de la casa</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$160</span><a href="https://wa.me/524492908767?text=Quiero%20Doriboneles" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🍿</div>
+            <div class="mc-info"><h4 class="mc-name">BONELES</h4><p class="mc-desc">Incluye papas gajo</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$135</span><a href="https://wa.me/524492908767?text=Quiero%20Boneles" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🥔</div>
+            <div class="mc-info"><h4 class="mc-name">PAPAS GAJO</h4><p class="mc-desc">Orden $55 · Con queso $70</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$55 / $70</span><a href="https://wa.me/524492908767?text=Quiero%20Papas%20Gajo" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🍟</div>
+            <div class="mc-info"><h4 class="mc-name">PAPAS FRANCESA</h4><p class="mc-desc">Orden $55 · Con queso $70</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$55 / $70</span><a href="https://wa.me/524492908767?text=Quiero%20Papas%20Francesa" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🧀</div>
+            <div class="mc-info"><h4 class="mc-name">PAPAS CHEDDAR</h4><p class="mc-desc">Con queso cheddar y tocino</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$80</span><a href="https://wa.me/524492908767?text=Quiero%20Papas%20Cheddar" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🌭</div>
+            <div class="mc-info"><h4 class="mc-name">SALCHIPAPAS</h4><p class="mc-desc">El clásico irresistible</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$75</span><a href="https://wa.me/524492908767?text=Quiero%20Salchipapas" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🐙</div>
+            <div class="mc-info"><h4 class="mc-name">SALCHIPULPOS</h4><p class="mc-desc">Variante especial de la casa</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$75</span><a href="https://wa.me/524492908767?text=Quiero%20Salchipulpos" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🧅</div>
+            <div class="mc-info"><h4 class="mc-name">AROS DE CEBOLLA</h4><p class="mc-desc">14 piezas doradas y crujientes</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$70</span><a href="https://wa.me/524492908767?text=Quiero%20Aros%20de%20Cebolla" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel: HOT DOGS -->
+    <div class="menu-panel" id="tab-hotdogs">
+      <div class="menu-note">✅ Incluyen: jitomate, cebolla, aguacate y aderezos</div>
+      <div class="menu-grid">
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🌭</div>
+            <div class="mc-info"><h4 class="mc-name">FINEDOGS</h4><p class="mc-desc">Salchicha y tocino</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$30 · $90 (x3)</span><a href="https://wa.me/524492908767?text=Quiero%20Finedogs" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card hot" data-aos="fade-up">
+          <div class="mc-badge">⭐ Popular</div>
+          <div class="mc-top"><div class="mc-emoji">🌭</div>
+            <div class="mc-info"><h4 class="mc-name">MASTERDOGS</h4><p class="mc-desc">Salchicha, tocino, jamón y doble queso</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$40 · $120 (x3)</span><a href="https://wa.me/524492908767?text=Quiero%20Masterdogs" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel: QUESADILLAS -->
+    <div class="menu-panel" id="tab-quesadillas">
+      <div class="menu-note">✅ Incluyen: lechuga, jitomate, cebolla, aguacate y aderezos</div>
+      <div class="menu-grid">
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🫓</div>
+            <div class="mc-info"><h4 class="mc-name">QUESADILLA JAMÓN</h4><p class="mc-desc">Clásica y deliciosa</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$60</span><a href="https://wa.me/524492908767?text=Quiero%20Quesadilla%20de%20Jamón" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🫓</div>
+            <div class="mc-info"><h4 class="mc-name">QUESADILLA SALCHICHA</h4><p class="mc-desc">Con salchicha gratinada</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$70</span><a href="https://wa.me/524492908767?text=Quiero%20Quesadilla%20de%20Salchicha" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🫓</div>
+            <div class="mc-info"><h4 class="mc-name">QUESADILLA MILANESA</h4><p class="mc-desc">Con milanesa crujiente</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$80</span><a href="https://wa.me/524492908767?text=Quiero%20Quesadilla%20de%20Milanesa" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel: ENSALADAS -->
+    <div class="menu-panel" id="tab-ensaladas">
+      <div class="menu-note">🥗 Aderezos disponibles: Ranch y Chimichurri</div>
+      <div class="menu-grid">
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🥗</div>
+            <div class="mc-info"><h4 class="mc-name">ENSALADA DE POLLO</h4><p class="mc-desc">Lechuga italiana, pollo a la plancha, jitomate, aguacate, apio, zanahoria, mango, crotones y parmesano</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$110</span><a href="https://wa.me/524492908767?text=Quiero%20Ensalada%20de%20Pollo" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🥗</div>
+            <div class="mc-info"><h4 class="mc-name">ENSALADA DE RES</h4><p class="mc-desc">Lechuga italiana, bisteck a la plancha, jitomate, aguacate, apio, zanahoria, mango, crotones y parmesano</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$100</span><a href="https://wa.me/524492908767?text=Quiero%20Ensalada%20de%20Res" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel: SANDWICHES -->
+    <div class="menu-panel" id="tab-sandwiches">
+      <div class="menu-note">✅ Incluyen: lechuga, jitomate, cebolla, aguacate y aderezos</div>
+      <div class="menu-grid">
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🥪</div>
+            <div class="mc-info"><h4 class="mc-name">SANDWICH JAMÓN</h4><p class="mc-desc">Jamón con todos los aderezos</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$60</span><a href="https://wa.me/524492908767?text=Quiero%20Sandwich%20de%20Jamón" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🥪</div>
+            <div class="mc-info"><h4 class="mc-name">SANDWICH SALCHICHA</h4><p class="mc-desc">Salchicha con todos los aderezos</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$70</span><a href="https://wa.me/524492908767?text=Quiero%20Sandwich%20de%20Salchicha" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🥪</div>
+            <div class="mc-info"><h4 class="mc-name">SANDWICH MILANESA</h4><p class="mc-desc">Milanesa con todos los aderezos</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$80</span><a href="https://wa.me/524492908767?text=Quiero%20Sandwich%20de%20Milanesa" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel: BEBIDAS -->
+    <div class="menu-panel" id="tab-bebidas">
+      <div class="menu-grid">
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🥤</div>
+            <div class="mc-info"><h4 class="mc-name">REFRESCO</h4><p class="mc-desc">Variedad de refrescos</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$30</span><a href="https://wa.me/524492908767?text=Quiero%20un%20Refresco" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🌊</div>
+            <div class="mc-info"><h4 class="mc-name">AGUA DE SABOR</h4><p class="mc-desc">½ litro · 1 litro</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$20 / $30</span><a href="https://wa.me/524492908767?text=Quiero%20Agua%20de%20Sabor" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card hot" data-aos="fade-up">
+          <div class="mc-badge">🏠 De la casa</div>
+          <div class="mc-top"><div class="mc-emoji">🍓</div>
+            <div class="mc-info"><h4 class="mc-name">TONYRIÑA</h4><p class="mc-desc">Frutos rojos, limón, sprite, endulzante y agua mineral</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$40</span><a href="https://wa.me/524492908767?text=Quiero%20una%20Tonyriña" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">💙</div>
+            <div class="mc-info"><h4 class="mc-name">SONIC</h4><p class="mc-desc">Limonada natural azul</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$35</span><a href="https://wa.me/524492908767?text=Quiero%20un%20Sonic" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🌸</div>
+            <div class="mc-info"><h4 class="mc-name">BARBIE</h4><p class="mc-desc">Piña colada rosada</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$40</span><a href="https://wa.me/524492908767?text=Quiero%20una%20Barbie" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card" data-aos="fade-up">
+          <div class="mc-top"><div class="mc-emoji">🏝️</div>
+            <div class="mc-info"><h4 class="mc-name">PARADISE</h4><p class="mc-desc">Mango, granadina y jugo azul</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$40</span><a href="https://wa.me/524492908767?text=Quiero%20un%20Paradise" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+        <div class="menu-card hot" data-aos="fade-up">
+          <div class="mc-badge">🍦 Favorito</div>
+          <div class="mc-top"><div class="mc-emoji">🥛</div>
+            <div class="mc-info"><h4 class="mc-name">MALTEADA</h4><p class="mc-desc">Fresa · Chocolate · Café · Vainilla</p></div>
+          </div>
+          <div class="mc-bottom"><span class="mc-price">$50</span><a href="https://wa.me/524492908767?text=Quiero%20una%20Malteada" target="_blank" class="mc-order">Pedir 🛒</a></div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ========== NOSOTROS ========== -->
+  <section id="nosotros">
+    <div class="nosotros-wrap">
+      <div class="nosotros-left" data-aos="fade-right">
+        <div class="section-tag">Quiénes Somos</div>
+        <h2 class="section-title">NUESTRA<br>HISTORIA 🏠</h2>
+        <div class="section-line" style="margin:16px 0 24px"></div>
+        <p>En <strong>Mr. Tony Bistro</strong> nacimos con una sola misión: hacer las hamburguesas más sabrosas de Aguascalientes. Cada ingrediente es elegido con cuidado, cada burger es preparada con pasión.</p>
+        <p>Somos el lugar donde la familia y los amigos se reúnen para disfrutar sabores únicos que no encontrarás en ningún otro lado. Nuestras salsas artesanales y nuestras combinaciones originales nos hacen diferentes.</p>
+
+        <div class="valores-grid">
+          <div class="valor-card" data-aos="zoom-in" data-aos-delay="100">
+            <div class="valor-icon">🥩</div>
+            <h4>Ingredientes Frescos</h4>
+            <p>Seleccionamos la mejor calidad cada día</p>
+          </div>
+          <div class="valor-card" data-aos="zoom-in" data-aos-delay="200">
+            <div class="valor-icon">🔥</div>
+            <h4>Salsas Artesanales</h4>
+            <p>9 salsas únicas hechas en nuestra cocina</p>
+          </div>
+          <div class="valor-card" data-aos="zoom-in" data-aos-delay="300">
+            <div class="valor-icon">❤️</div>
+            <h4>Hecho con Amor</h4>
+            <p>Cada burger tiene el sazón de casa</p>
+          </div>
+          <div class="valor-card" data-aos="zoom-in" data-aos-delay="400">
+            <div class="valor-icon">📲</div>
+            <h4>Pedidos Express</h4>
+            <p>Directo por WhatsApp, rápido y fácil</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="nosotros-right" data-aos="fade-left">
+        <div class="horario-card">
+          <div class="hc-header">
+            <span class="hc-crown">👑</span>
+            <div>
+              <h3>MR. TONY BISTRO</h3>
+              <p class="dancing" style="color:var(--gold)">Horario de atención</p>
+            </div>
+          </div>
+          <ul class="horario-list">
+            <li class="closed"><span class="dia">Lunes</span><span class="estado cerrado">Cerrado</span></li>
+            <li><span class="dia">Martes</span><span class="estado abierto">Abierto ✓</span></li>
+            <li class="closed"><span class="dia">Miércoles</span><span class="estado cerrado">Cerrado</span></li>
+            <li><span class="dia">Jueves</span><span class="estado abierto">Abierto ✓</span></li>
+            <li><span class="dia">Viernes</span><span class="estado abierto">Abierto ✓</span></li>
+            <li><span class="dia">Sábado</span><span class="estado abierto">Abierto ✓</span></li>
+            <li><span class="dia">Domingo</span><span class="estado abierto">Abierto ✓</span></li>
+          </ul>
+          <a href="https://wa.me/524492908767" target="_blank" class="hc-wa-btn">
+            📲 Confirmar horario por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SALSAS ========== -->
+  <section id="salsas">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-tag" style="background:rgba(255,255,255,0.15);color:white">Acompañamientos</div>
+      <h2 class="section-title" style="color:white">NUESTRAS<br>SALSAS 🔥</h2>
+      <p class="section-sub" style="color:rgba(255,255,255,0.6)">Elige tu favorita — o pide todas</p>
+      <div class="section-line" style="background:rgba(255,255,255,0.3)"></div>
+    </div>
+
+    <div class="salsas-grid" data-aos="fade-up">
+      <div class="salsa-card" style="--delay:0.1s">
+        <div class="salsa-fire">🔥</div>
+        <div class="salsa-name">Búfalo</div>
+        <div class="salsa-heat">
+          <span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot"></span><span class="heat-dot"></span>
+        </div>
+        <div class="salsa-desc">Clásica y picante, la favorita de los valientes</div>
+      </div>
+      <div class="salsa-card" style="--delay:0.2s">
+        <div class="salsa-fire">🥩</div>
+        <div class="salsa-name">BBQ</div>
+        <div class="salsa-heat">
+          <span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span>
+        </div>
+        <div class="salsa-desc">Ahumada y dulce, perfecta con las wings</div>
+      </div>
+      <div class="salsa-card" style="--delay:0.3s">
+        <div class="salsa-fire">🥭</div>
+        <div class="salsa-name">Mango Habanero</div>
+        <div class="salsa-heat">
+          <span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot"></span>
+        </div>
+        <div class="salsa-desc">Dulce pero con el golpe del habanero</div>
+      </div>
+      <div class="salsa-card" style="--delay:0.4s">
+        <div class="salsa-fire">🍓</div>
+        <div class="salsa-name">Fresa Chipotle</div>
+        <div class="salsa-heat">
+          <span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span>
+        </div>
+        <div class="salsa-desc">Fruta y ahumado en perfecta armonía</div>
+      </div>
+      <div class="salsa-card" style="--delay:0.5s">
+        <div class="salsa-fire">💥</div>
+        <div class="salsa-name">Explosión</div>
+        <div class="salsa-heat">
+          <span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot active"></span><span class="heat-dot active"></span>
+        </div>
+        <div class="salsa-desc">La más potente. No apta para cobardes 😈</div>
+      </div>
+      <div class="salsa-card" style="--delay:0.6s">
+        <div class="salsa-fire">🍋</div>
+        <div class="salsa-name">Lemmon Pepper</div>
+        <div class="salsa-heat">
+          <span class="heat-dot active"></span><span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span>
+        </div>
+        <div class="salsa-desc">Cítrica y refrescante con toque de pimienta</div>
+      </div>
+      <div class="salsa-card" style="--delay:0.7s">
+        <div class="salsa-fire">🧀</div>
+        <div class="salsa-name">Parmesano</div>
+        <div class="salsa-heat">
+          <span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span>
+        </div>
+        <div class="salsa-desc">Cremosa y suave, para los que prefieren sin picante</div>
+      </div>
+      <div class="salsa-card" style="--delay:0.8s">
+        <div class="salsa-fire">🤠</div>
+        <div class="salsa-name">Ranch</div>
+        <div class="salsa-heat">
+          <span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span>
+        </div>
+        <div class="salsa-desc">El aderezo clásico que combina con todo</div>
+      </div>
+      <div class="salsa-card" style="--delay:0.9s">
+        <div class="salsa-fire">🌿</div>
+        <div class="salsa-name">Chimichurri</div>
+        <div class="salsa-heat">
+          <span class="heat-dot active"></span><span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span><span class="heat-dot"></span>
+        </div>
+        <div class="salsa-desc">Herbáceo y vibrante, de inspiración argentina</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALERIA ========== -->
+  <section id="galeria">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-tag">Síguenos</div>
+      <h2 class="section-title">NUESTRO<br>AMBIENTE 📸</h2>
+      <p class="section-sub">Cada visita es una experiencia única</p>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="galeria-grid" data-aos="fade-up">
+      <div class="gal-card tall">
+        <div class="gal-inner" style="background:linear-gradient(135deg,#2A7A3B,#1a5228)">
+          <div class="gal-emoji">🏆</div>
+          <div class="gal-label">Big Boss</div>
+        </div>
+      </div>
+      <div class="gal-card">
+        <div class="gal-inner" style="background:linear-gradient(135deg,#5C3317,#3a200f)">
+          <div class="gal-emoji">🍗</div>
+          <div class="gal-label">Wings</div>
+        </div>
+      </div>
+      <div class="gal-card">
+        <div class="gal-inner" style="background:linear-gradient(135deg,#E8B923,#b88a10)">
+          <div class="gal-emoji">🍟</div>
+          <div class="gal-label">Papas</div>
+        </div>
+      </div>
+      <div class="gal-card wide">
+        <div class="gal-inner" style="background:linear-gradient(135deg,#C0392B,#922b21)">
+          <div class="gal-emoji">🔥</div>
+          <div class="gal-label">Salsas de fuego</div>
+        </div>
+      </div>
+      <div class="gal-card">
+        <div class="gal-inner" style="background:linear-gradient(135deg,#1a1008,#3a2a14)">
+          <div class="gal-emoji">🥤</div>
+          <div class="gal-label">Tonyriña</div>
+        </div>
+      </div>
+      <div class="gal-card">
+        <div class="gal-inner" style="background:linear-gradient(135deg,#2A7A3B,#E8B923)">
+          <div class="gal-emoji">👑</div>
+          <div class="gal-label">Mr. Tony</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="galeria-cta" data-aos="fade-up">
+      <p>¿Quieres ver más? Síguenos en redes y comparte tu experiencia</p>
+      <span class="tag-mention">📷 @mrtonybistrо · Aguascalientes</span>
+    </div>
+  </section>
+
+  <!-- ========== UBICACION ========== -->
+  <section id="ubicacion">
+    <div class="section-header" data-aos="fade-up">
+      <div class="section-tag">Encuéntranos</div>
+      <h2 class="section-title">DÓNDE<br>ESTAMOS 📍</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="ubicacion-wrap">
+      <div class="ubicacion-info" data-aos="fade-right">
+        <h3>Ven a visitarnos</h3>
+
+        <div class="ubi-item">
+          <div class="ubi-icon">📍</div>
+          <div>
+            <div class="ubi-label">Dirección</div>
+            <div class="ubi-value">Aguascalientes, Ags., México<br>
+              <small>Contáctanos por WhatsApp para la dirección exacta</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="ubi-item">
+          <div class="ubi-icon">📞</div>
+          <div>
+            <div class="ubi-label">Teléfono / WhatsApp</div>
+            <div class="ubi-value"><a href="tel:+524492908767">449 290 87 67</a></div>
+          </div>
+        </div>
+
+        <div class="ubi-item">
+          <div class="ubi-icon">🕐</div>
+          <div>
+            <div class="ubi-label">Días de atención</div>
+            <div class="ubi-value">Martes, Jueves, Viernes, Sábado y Domingo<br>
+              <small style="color:var(--red)">⚠️ Cerramos lunes y miércoles</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="ubi-item">
+          <div class="ubi-icon">🌐</div>
+          <div>
+            <div class="ubi-label">Redes Sociales</div>
+            <div class="ubi-value">Facebook · Google · WhatsApp</div>
+          </div>
+        </div>
+
+        <div class="ubi-actions">
+          <a href="https://maps.google.com/?q=Aguascalientes,+Ags,+Mexico" target="_blank" class="btn-maps">
+            🗺️ Abrir en Google Maps
+          </a>
+          <a href="https://wa.me/524492908767?text=¿Cuál%20es%20la%20dirección%20exacta?" target="_blank" class="btn-wa-dir">
+            📲 Pedir dirección
+          </a>
+        </div>
+      </div>
+
+      <div class="map-panel" data-aos="fade-left">
+        <a href="https://maps.google.com/?q=Aguascalientes,+Ags,+Mexico" target="_blank" class="map-box">
+          <div class="map-pin-anim">
+            <div class="pin-circle"></div>
+            <div class="pin-dot">📍</div>
+          </div>
+          <p class="map-box-title">MR. TONY BISTRO</p>
+          <p class="map-box-sub">Aguascalientes, Ags.</p>
+          <span class="map-open-btn">Ver en Maps →</span>
+        </a>
+
+        <div class="contact-card" data-aos="zoom-in" data-aos-delay="200">
+          <p class="cc-title">¿Listo para ordenar?</p>
+          <p class="cc-sub">Escríbenos directamente y recibe tu pedido</p>
+          <a href="https://wa.me/524492908767?text=¡Hola!%20Quiero%20hacer%20un%20pedido%20🍔" target="_blank" class="cc-btn">
+            📲 Iniciar pedido por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">👑 MR. TONY BISTRO</div>
+        <p class="footer-tagline dancing">El sabor que te enamora</p>
+        <p class="footer-desc">Las hamburguesas más sabrosas de Aguascalientes. Ven a conocernos o pide por WhatsApp.</p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Menú</h4>
+        <ul>
+          <li><a href="#menu">🍔 Hamburguesas</a></li>
+          <li><a href="#menu">🍗 Wings & Snacks</a></li>
+          <li><a href="#menu">🌭 Hot Dogs</a></li>
+          <li><a href="#menu">🫓 Quesadillas</a></li>
+          <li><a href="#menu">🥗 Ensaladas</a></li>
+          <li><a href="#menu">🥤 Bebidas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Información</h4>
+        <ul>
+          <li><a href="#nosotros">🏠 Nosotros</a></li>
+          <li><a href="#salsas">🔥 Nuestras Salsas</a></li>
+          <li><a href="#ubicacion">📍 Ubicación</a></li>
+          <li><a href="tel:+524492908767">📞 449 290 87 67</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact-col">
+        <h4>Pide tu orden</h4>
+        <p>Escríbenos por WhatsApp y recibe tu burger favorita</p>
+        <a href="https://wa.me/524492908767?text=¡Hola!%20Quiero%20hacer%20un%20pedido%20🍔" target="_blank" class="footer-wa-btn">
+          📲 Ordenar por WhatsApp
+        </a>
+        <p class="footer-closed-note">⚠️ Cerramos lunes y miércoles</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Mr. Tony Bistro · Aguascalientes, México</p>
+      <p>Hecho con ❤️ y mucho sazón</p>
+    </div>
+  </footer>
+
+  <!-- ========== WHATSAPP FLOTANTE ========== -->
+  <a href="https://wa.me/524492908767?text=¡Hola!%20Quiero%20hacer%20un%20pedido%20🍔" target="_blank" class="wa-float" id="waFloat" aria-label="Pedir por WhatsApp">
+    <div class="wa-tooltip">¡Pide ahora! 🍔</div>
+    <span class="wa-icon">📲</span>
+  </a>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Volver arriba">↑</button>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+</body>
+</html>
